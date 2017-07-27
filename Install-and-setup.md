@@ -1,4 +1,7 @@
-# Requirements 
+Here we comment the requirements to install eDiVA locally, and how to configure eDiVA to work with the NextFlow pipeline management tool.
+If you are interested to use eDiVA with the provided Docker implementation, skip to the end of the page, or read the README.md in the Docker folder of the repository.
+
+# Local installation requirements 
 
 List of external tools 
 
@@ -13,8 +16,8 @@ List of external tools
 * [Tabix](http://www.htslib.org/download/)
 * [Bcftools](https://samtools.github.io/bcftools/bcftools.html) 
 * [dbNSP](ftp://ftp.ncbi.nih.gov/snp/organisms/human_9606/VCF/) database split by snp and indels with
-    * bcftools view -v snps dbsnp.vcf.gz | bbcftools norm  -m - > snps.vcf
-    * bcftools view -v indels dbsnp.vcf.gz | bbcftools norm  -m - > indels.vcf
+    * bcftools view -v snps dbsnp.vcf.gz | bcftools norm  -m - > snps.vcf
+    * bcftools view -v indels dbsnp.vcf.gz | bcftools norm  -m - > indels.vcf
 * mysql-client
 
 Python packages required:
@@ -30,16 +33,12 @@ Python packages required:
 * biopython
 * python-tk [with apt-get]
 
-
-
-
-
 -----
 
 #  NextFlow Configuration 
 
 Once Installed NextFlow, you can run eDiVA with simple one-liners, provided you configure properly NextFlow.
-To do so, you will need to edit the profded nextfow.config file, adding your own parameters.
+To do so, you will need to edit the provided nextfow.config file, adding your own parameters.
 
 The most basic setup is to run eDiVA locally, for this you simply need to adapt the paths so they will refer to the installed tools in your machine.
 
