@@ -1,5 +1,6 @@
 Here we comment the requirements to install eDiVA locally, and how to configure eDiVA to work with the NextFlow pipeline management tool.
-If you are interested to use eDiVA with the provided Docker implementation, skip to the end of the page, or read the README.md in the Docker folder of the repository.
+If you are interested to use eDiVA with the provided Docker implementation, skip to the end of the page, or read the [README.md](Docker/README.md)
+  in the Docker folder of the repository.
 
 # Local installation requirements 
 
