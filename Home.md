@@ -5,11 +5,11 @@ eDiVA goes from fastq files to prioritized list of variants for genomics data.
 It is composed of four main steps but it requires several external components to work properly.
 In the first link, Install and setup, the external links and requirements are listed, as well as tips on NextFlow configuration to run eDiVA locally or within an HPC environmeny
 
-*  [Install and setup]
-*  [Step 1 eDiVA-Predict]
-*  [Step 1.5 eDiVA_prepare_for_annotation]
-*  [Step 2-3 eDiVA-Annotate  eDiVA-Score]
-*  [Step 4 eDiVa-Prioritize]
+* [[Install and setup|Install and setup]]
+*  [[Step 1 eDiVA-Predict|Step 1 eDiVA-Predict]]
+*  [[Step 1.5 eDiVA_prepare_for_annotation|Step 1.5 eDiVA_prepare_for_annotation]]
+*  [[Step 2-3 eDiVA-Annotate  eDiVA-Score|Step 2-3 eDiVA-Annotate  eDiVA-Score]]
+*  [[Step 4 eDiVa-Prioritize|Step 4 eDiVa-Prioritize]]
 
 
 ** Disclaimer for Steps 2- 4 **
