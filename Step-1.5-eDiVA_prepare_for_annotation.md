@@ -38,4 +38,4 @@ nextflow run eDiVA_prepare_for_annotation.nf \
 
 -----
 
- [Step 2-3 eDiVA-Annotate  eDiVA-Score]
+ [[Step 2-3 eDiVA-Annotate  eDiVA-Score|Step 2-3 eDiVA-Annotate  eDiVA-Score]]
