@@ -49,5 +49,5 @@ nextflow run eDiVA-Predict.nf \
 
 -----
 
-[Step 1.5 eDiVA_prepare_for_annotation]
+[[Step 1.5 eDiVA_prepare_for_annotation|Step 1.5 eDiVA_prepare_for_annotation]]
 
