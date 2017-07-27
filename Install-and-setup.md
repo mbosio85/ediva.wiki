@@ -104,4 +104,4 @@ In the Docker folder there are 4  items:
     *  We will provide you with a link to download them because their size exceed the 20GB  
 
 
-[Step 1 eDiVA-Predict]
+[[Step 1 eDiVA-Predict|Step 1 eDiVA-Predict]]
