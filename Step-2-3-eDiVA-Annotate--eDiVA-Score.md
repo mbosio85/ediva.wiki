@@ -42,4 +42,4 @@ nextflow run eDiVA-Annotate.nf \
 
 -----
 
-[Step 4 eDiVa-Prioritize]
+[[Step 4 eDiVa-Prioritize|Step 4 eDiVa-Prioritize]]
