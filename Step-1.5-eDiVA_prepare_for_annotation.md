@@ -13,7 +13,9 @@ nextflow run eDiVA_prepare_for_annotation.nf \
 
 * OUTF : output folder
 *  CPU : number of CPU to use for the task
-*  FAMILY_INFO : it is a text file obtained by concatenating the individual *sample_info.txt* of all samples, one per line.
+*  FAMILY_INFO : it is a text file obtained by concatenating:
+    * A header line with : "ID status vcf bam"  separated by tab
+    * The individual *sample_info.txt* of all samples, one per line.
     *  It is important here to double check the text file to verify the AFFECTED column is correct, 0 for non-affected samples and 1 for the affected ones
 
 **Outputs**
