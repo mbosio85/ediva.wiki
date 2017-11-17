@@ -16,6 +16,9 @@ List of external tools
 * [Bwa](http://bio-bwa.sourceforge.net/) 0.7.10
 * [Tabix](http://www.htslib.org/download/)
 * [Bcftools](https://samtools.github.io/bcftools/bcftools.html) 
+* [R](https://cran.r-project.org/)
+   * Caret package
+   * RandomForest packcage
 * [dbNSP](ftp://ftp.ncbi.nih.gov/snp/organisms/human_9606/VCF/) database split by snp and indels with
     * bcftools view -v snps dbsnp.vcf.gz | bcftools norm  -m - > snps.vcf
     * bcftools view -v indels dbsnp.vcf.gz | bcftools norm  -m - > indels.vcf
