@@ -19,7 +19,7 @@ List of external tools
 * [R](https://cran.r-project.org/)
    * Caret package
    * RandomForest packcage
-* [dbNSP](ftp://ftp.ncbi.nih.gov/snp/organisms/human_9606/VCF/) database split by snp and indels with
+* [dbNSP](ftp://gsapubftp-anonymous@ftp.broadinstitute.org/bundle/hg19/dbsnp_138.hg19.vcf.gz) database split by snp and indels with
     * bcftools view -v snps dbsnp.vcf.gz | bcftools norm  -m - > snps.vcf
     * bcftools view -v indels dbsnp.vcf.gz | bcftools norm  -m - > indels.vcf
 * mysql-client
