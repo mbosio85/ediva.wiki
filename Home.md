@@ -16,5 +16,6 @@ In the first link, Install and setup, the external links and requirements are li
 eDiVA steps 2-4 are currently available online at [http://www.ediva.crg.eu/](http://www.ediva.crg.eu/) , where the database is maintained and updated when needed.
 To run this part of the pipeline locally, please follow the installation intstructions for Docker usage **[here](https://github.com/mbosio85/ediva/tree/master/Docker)**
 
-
+**How to train your own model on the same training data""
+*  [[RF train doc|RF train doc]]
 
