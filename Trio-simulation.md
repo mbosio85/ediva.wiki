@@ -4,6 +4,10 @@
 * 3 bam files with the alignment of parents and offspring [e.g. NA12878 NA12891 NA12892]
 * 1 vcf file for the trio
 * 1 txt file with the variants to simulate 
+   * Each variants has a field which needs to be one of the following values for inheritance:
+     * Recessive
+     * DeNovo   
+     * Compound
 
 ## Output:
 * simulated reads 
