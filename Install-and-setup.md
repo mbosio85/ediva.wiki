@@ -36,6 +36,8 @@ Python packages required:
 * mysql-connector==2.1.4
 * biopython
 * python-tk [with apt-get]
+* networkx==1.11  [important]
+* pandas
 
 -----
 
@@ -104,8 +106,7 @@ In the Docker folder there are 4  items:
     * This includes all external tools and eDiVA code to run pieces of the pipeline
 * eDiVA-DB:
     * Dockerfile to build the database image of eDiVA.
-    * To properly build it you will need to contact us to download the .sql.gz files composing the database 
-    *  We will provide you with a link to download them because their size exceed the 20GB  
-
+    * To properly build it you can to contact us to generate the .sql.gz files composing the database.
+   
 
 [[Step 1 eDiVA-Predict|Step 1 eDiVA-Predict]]
